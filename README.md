@@ -3,7 +3,7 @@
 On-device IMU gesture recognition wand powered by **ESP32** and **TinyML**, featuring wireless telemetry and real-time 3D web visualization.
 
 ## Repository Structure
-- firmware/ — Embedded C/C++ source code (sensor acquisition,TinyML inference,wireless protocols)
+- `firmware/` — Embedded C/C++ source code (sensor acquisition,TinyML inference,wireless protocols)
 - hardware/ — Pinout mappings,schematics,BOM and wiring documentation
 - logs/ — Timestamped serial telemetry and validation datasets (.csv / .txt)
 - docs/ — Phase notes,architecture decisions and demo media
