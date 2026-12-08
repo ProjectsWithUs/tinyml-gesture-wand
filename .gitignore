@@ -1,0 +1,15 @@
+﻿# Build & IDE
+.pio/
+build/
+*.o
+*.elf
+*.bin
+
+# Local Secrets
+secrets.h
+config_local.h
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
